@@ -1,0 +1,18 @@
+# Media & user files
+data/**
+qbittorrent/Downloads/**
+music_downloader/data/**
+
+# Databases
+postgres/**
+db/**
+
+# App caches
+jellyfin/cache/**
+
+# Secrets
+*.env
+
+# Allow placeholders
+!.gitkeep
+
